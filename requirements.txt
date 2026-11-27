@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+pyopenms
+pymzml
+openpyxl
+
+# Optional acceleration used by main/step3.py:
+# numba
