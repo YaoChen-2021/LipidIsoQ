@@ -37,10 +37,10 @@ Please run the program from the 'main' directory; the program uses relative path
 
 In `main/config.py`, you can adjust `input_folder`, `output_folder`, `mz_tolerance`, `min_peak_height`, `snr_threshold`, and the response factor. `run_ecn` and `run_stepF` are both set to `False` by default; when `run_stepF` is enabled, the response factor is calculated using standard sample data.
 
-## 下载统计说明
+## Download Statistics
 
-- 徽章服务：[Shields.io GitHub Downloads](https://shields.io/badges/git-hub-downloads-all-assets-all-releases)。
-- 数据来源：[GitHub Releases API](https://docs.github.com/en/rest/releases/releases) 中 Release 附件的 `download_count`。
-- 仓库中保留原始程序与数据，Python 缓存和 IDE 配置不纳入发布包。
+- Badge service: [Shields.io GitHub Downloads](https://shields.io/badges/git-hub-downloads-all-assets-all-releases).
+- Data source: the `download_count` field for release assets in the [GitHub Releases API](https://docs.github.com/en/rest/releases/releases).
+- The repository retains the original source code and data. Python cache files and IDE configuration files are excluded from the release package.
 
-本仓库采用 [GNU Affero General Public License v3.0（AGPL-3.0）](LICENSE) 开源许可证。
+This repository is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
