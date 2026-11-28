@@ -6,7 +6,7 @@
 [![GitHub watchers](https://img.shields.io/github/watchers/YaoChen-2021/LipidIsoQ?logoColor=%231c9099&color=1c9099)](https://github.com/YaoChen-2021/LipidIsoQ/watchers)
 
 LipidIsoQ is a Python analysis tool for processing EAD-MS lipid data. This tool enables the qualitative and quantitative analysis of lipid isomers.
-
+Lipidisoq includes the functionality of the “EIEIO-Annotation-Tool” repository.
 ## Download the entire folder
 
 **[Download LipidIsoQ.zip](https://github.com/YaoChen-2021/LipidIsoQ/releases/latest/download/LipidIsoQ.zip)**
