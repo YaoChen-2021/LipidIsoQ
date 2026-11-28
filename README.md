@@ -18,22 +18,21 @@ It is recommended to use a standalone Python 3.10 environment (the root director
 
 Please run the program from the 'main' directory; the program uses relative paths to read the index table and input data. By default, it reads mzML files from 'main/input-mzml/' and writes results to `main/output/`, which may overwrite existing results with the same filename.
 
-## 文件说明
-
-| 路径 | 内容 |
+## File Description
+| Path | Content |
 | --- | --- |
-| `main/Summary.py` | 主分析流程与 Excel 输出 |
-| `main/config.py` | 输入输出目录、响应因子和流程参数 |
-| `main/step1.py` 至 `main/step4.py` | 数据处理与分析步骤 |
-| `main/ECN_models.py` | 可选 ECN 模型处理 |
-| `main/stepF.py` | 标准品响应因子计算 |
-| `main/index1.xlsx`、`main/index2.xlsx`、`main/index3.xlsx` | 分析索引表 |
-| `main/input-mzml/test.mzML` | 示例输入数据 |
-| `main/Standards_mzml/standards.mzML`、`main/Standards.xlsx` | 标准品数据和索引 |
-| `main/output/test_output.xlsx` | 原目录中的示例结果 |
+| `main/Summary.py` | Main Analysis Workflow and Excel Output |
+| `main/config.py` | Input and Output Directories, Response Factors and Process Parameters choose|
+| `main/step1.py` to `main/step4.py` | Data Process and Analysis |
+| `main/ECN_models.py` | Optional ECN Model Processing |
+| `main/stepF.py` | Calculation of Response Factors for Reference Standards |
+| `main/index1.xlsx`、`main/index2.xlsx`、`main/index3.xlsx` | Index tables |
+| `main/input-mzml/test.mzML` | Sample Input Data |
+| `main/Standards_mzml/standards.mzML`、`main/Standards.xlsx` | Reference Standards Data and Indexes |
+| `main/output/test_output.xlsx` | Sample results from the original directory |
 | `lipidisoq.tif` | 项目图像 |
 
-在 `main/config.py` 中可调整 `input_folder`、`output_folder`、`mz_tolerance`、`min_peak_height`、`snr_threshold` 和响应因子。`run_ecn` 与 `run_stepF` 默认均为 `False`；启用 `run_stepF` 时使用标准品数据计算响应因子。
+In `main/config.py`, you can adjust `input_folder`, `output_folder`, `mz_tolerance`, `min_peak_height`, `snr_threshold`, and the response factor. `run_ecn` and `run_stepF` are both set to `False` by default; when `run_stepF` is enabled, the response factor is calculated using standard sample data.
 
 ## 下载统计说明
 
