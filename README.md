@@ -4,6 +4,8 @@
 
 LipidIsoQ is a Python analysis tool for processing EAD-MS lipid data. This tool enables the qualitative and quantitative analysis of lipid isomers.
 
+![LipidIsoQ logo](lipidisoq.png)
+
 ## Download the entire folder
 
 **[Download LipidIsoQ.zip](https://github.com/YaoChen-2021/LipidIsoQ/releases/latest/download/LipidIsoQ.zip)**
@@ -30,7 +32,7 @@ Please run the program from the 'main' directory; the program uses relative path
 | `main/input-mzml/test.mzML` | Sample Input Data |
 | `main/Standards_mzml/standards.mzML`、`main/Standards.xlsx` | Reference Standards Data and Indexes |
 | `main/output/test_output.xlsx` | Sample results from the original directory |
-| `lipidisoq.tif` | 项目图像 |
+| `lipidisoq.tif`, `lipidisoq.png` | Original project image and PNG version for README display |
 
 In `main/config.py`, you can adjust `input_folder`, `output_folder`, `mz_tolerance`, `min_peak_height`, `snr_threshold`, and the response factor. `run_ecn` and `run_stepF` are both set to `False` by default; when `run_stepF` is enabled, the response factor is calculated using standard sample data.
 
