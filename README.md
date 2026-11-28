@@ -2,27 +2,21 @@
 
 [![Release downloads](https://img.shields.io/github/downloads/YaoChen-2021/LipidIsoQ/total?label=Release%20downloads)](https://github.com/YaoChen-2021/LipidIsoQ/releases)
 
-LipidIsoQ 是用于处理 mzML 脂质质谱数据的 Python 分析程序，包含数据读取、谱图匹配、异构体分析、可选 ECN 处理和 Excel 结果导出流程。
+LipidIsoQ is a Python analysis tool for processing EAD-MS lipid data. This tool enables the qualitative and quantitative analysis of lipid isomers.
 
-## 下载完整文件夹
+## Download the entire folder
 
-**[下载 LipidIsoQ.zip](https://github.com/YaoChen-2021/LipidIsoQ/releases/latest/download/LipidIsoQ.zip)**
+**[Download LipidIsoQ.zip](https://github.com/YaoChen-2021/LipidIsoQ/releases/latest/download/LipidIsoQ.zip)**
 
-压缩包包含程序源码、索引表、示例 mzML 数据、标准品数据、现有示例结果和项目图像。解压后进入 `LipidIsoQ` 文件夹。
+The compressed file contains the program source code, index tables, sample mzML data, standard sample data, existing sample results, and project images. After extracting the file, navigate to the 'LipidIsoQ' folder.
 
-上方徽章显示本仓库所有 Release 附件的累计下载次数，由 GitHub Release 下载数据生成，可能存在缓存延迟。此数值不包含 `git clone` 或 GitHub 的 **Code → Download ZIP** 下载，也不代表独立下载人数。为了计入统计，请使用上面的完整压缩包下载链接。
+The badge above displays the cumulative number of downloads for all Release attachments in this repository. To be included in the statistics, please use the complete compressed file download link above.
 
-## 环境与运行
+## Environment and Execution
 
-建议使用独立的 Python 3.10 环境（原目录包含 Python 3.10 的缓存文件）。依赖版本尚未锁定，安装后需要根据实际环境验证兼容性。
+It is recommended to use a standalone Python 3.10 environment (the root directory contains Python 3.10 cache files). Dependency versions have not yet been locked down; after installation, you will need to verify compatibility based on your actual environment.
 
-```bash
-python -m pip install -r requirements.txt
-cd main
-python Summary.py
-```
-
-请从 `main` 目录启动，程序使用相对路径读取索引表和输入数据。默认读取 `main/input-mzml/` 中的 mzML 文件，结果写入 `main/output/`，可能覆盖同名已有结果。
+Please run the program from the 'main' directory; the program uses relative paths to read the index table and input data. By default, it reads mzML files from 'main/input-mzml/' and writes results to `main/output/`, which may overwrite existing results with the same filename.
 
 ## 文件说明
 
