@@ -2,7 +2,7 @@
 
 [![Release downloads](https://img.shields.io/github/downloads/YaoChen-2021/LipidIsoQ/total?label=Release%20downloads)](https://github.com/YaoChen-2021/LipidIsoQ/releases)
 
-[![GitHub License](https://img.shields.io/github/license/YaoChen-2021/LipidIsoQ)](https://github.com/YaoChen-2021/LipidIsoQ)
+[![GitHub License](https://img.shields.io/github/license/YaoChen-2021/LipidIsoQ?v=agpl-3.0)](LICENSE)
 [![GitHub watchers](https://img.shields.io/github/watchers/YaoChen-2021/LipidIsoQ?logoColor=%231c9099&color=1c9099)](https://github.com/YaoChen-2021/LipidIsoQ/watchers)
 
 LipidIsoQ is a Python analysis tool for processing EAD-MS lipid data. This tool enables the qualitative and quantitative analysis of lipid isomers.
@@ -43,4 +43,4 @@ In `main/config.py`, you can adjust `input_folder`, `output_folder`, `mz_toleran
 - 数据来源：[GitHub Releases API](https://docs.github.com/en/rest/releases/releases) 中 Release 附件的 `download_count`。
 - 仓库中保留原始程序与数据，Python 缓存和 IDE 配置不纳入发布包。
 
-本仓库尚未指定开源许可证。
+本仓库采用 [GNU Affero General Public License v3.0（AGPL-3.0）](LICENSE) 开源许可证。
